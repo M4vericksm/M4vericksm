@@ -54,4 +54,11 @@ aprendendo arquitetura de sistemas e cloud na AWS
   <img src="https://img.shields.io/badge/TypeScript-171513?style=flat-square&logo=typescript&logoColor=f3ecdd"/>
 </p>
 
+### 四 　Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M4vericksm/M4vericksm/output/snake-dark.svg"/>
+  <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/M4vericksm/M4vericksm/output/snake.svg" width="100%"/>
+</picture>
+
 <p align="center"><sub>日々精進 · melhorar um pouco todo dia</sub></p>
